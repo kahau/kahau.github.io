@@ -1,9 +1,12 @@
 {
   "applinks": {
+      "apps": [],
       "details": [
            {
              "appIDs": [ 
                 "8P643WF2M4.com.hsbc.enterprise.core.mobilebanking.allcapabilities.dev", 
+                "B8BGPMF2XK.ae.hsbc.enterprise.hsbcuae.alpha",
+                "B8BGPMF2XK.ae.hsbc.enterprise.hsbcuae.dev",
                 "AD6MER959C.ae.hsbc.hsbcuae" 
               ],
              "components": [
@@ -15,7 +18,8 @@
            },
            {
              "appIDs": [ 
-                "B8BGPMF2Xk.com.hsbc.enterprise.hsbcuaeworldtrader.alpha", 
+                "B8BGPMF2XK.com.hsbc.enterprise.hsbcuaeworldtrader.alpha", 
+                "GU56KW94S9.com.hsbc.hsbcinvest",
                 "AD6MER959C.ae.hsbc.hsbcuaeworldtrader" 
               ],
              "components": [
