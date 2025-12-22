@@ -4,10 +4,10 @@
       "details": [
            {
              "appIDs": [ 
-                "G9W35RVDQQ.com.hsbc.enterprise.core.mobilebanking.allcapabilities.dev", 
-                "G9W35RVDQQ.ae.hsbc.enterprise.hsbcuae.alpha",
-                "G9W35RVDQQ.ae.hsbc.enterprise.hsbcuae.dev",
-                "G9W35RVDQQ.ae.hsbc.hsbcuae" 
+                "AXK447TCAD.com.hsbc.enterprise.core.mobilebanking.allcapabilities.dev", 
+                "AXK447TCAD.ae.hsbc.enterprise.hsbcuae.alpha",
+                "AXK447TCAD.ae.hsbc.enterprise.hsbcuae.dev",
+                "AXK447TCAD.ae.hsbc.hsbcuae" 
               ],
              "components": [
                {
@@ -18,9 +18,9 @@
            },
            {
              "appIDs": [ 
-                "G9W35RVDQQ.com.hsbc.enterprise.hsbcuaeworldtrader.alpha", 
-                "G9W35RVDQQ.com.hsbc.hsbcinvest",
-                "G9W35RVDQQ.ae.hsbc.hsbcuaeworldtrader" 
+                "AXK447TCAD.com.hsbc.enterprise.hsbcuaeworldtrader.alpha", 
+                "AXK447TCAD.com.hsbc.hsbcinvest",
+                "AXK447TCAD.ae.hsbc.hsbcuaeworldtrader" 
               ],
              "components": [
                {
